@@ -1,0 +1,11 @@
+/.lake
+.github/copilot-instructions.md
+LeanCode/test_file.py
+*.aux
+*.bbl
+*.fdb_latexmk
+*.fls
+*.log
+Notes/build/*
+Notes/_minted/*
+*.synctex.gz
